@@ -1,0 +1,27 @@
+.wl-dialog .wl-sources {min-width:0}
+.wl-dialog .wl-sources>.wl-row {margin-bottom:6px}
+.wl-dialog .wl-source-add {
+  border:1px dashed #a3bcb1;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff
+}
+.wl-dialog .wl-source-add .wl-row {margin:0 0 7px;gap:6px 12px}
+.wl-dialog .wl-source-add :is(button,select) {font-size:13px}
+.wl-dialog .wl-source-add :is(.wl-outline,.wl-primary,select) {padding:6px 10px}
+.wl-dialog .wl-source-add>.wl-row>select {margin-left:auto}
+.wl-dialog .wl-source-paste textarea {margin:10px 0 8px;height:110px}
+.wl-dialog .wl-source-paste .wl-row {margin:0}
+.wl-dialog .wl-source-errors {font-size:13px;max-height:100px;overflow:auto}
+.wl-dialog .wl-source-list {
+  max-height:clamp(186px,35dvh,355px);overflow:auto;padding-right:5px;margin-bottom:8px;
+  border-block:1px solid var(--line);scroll-padding-block:6px
+}
+.wl-dialog .wl-source-item+.wl-source-item {border-top:1px solid var(--line)}
+.wl-dialog .wl-source-title {display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:10px 0}
+.wl-dialog .wl-source-title label.wl-check {min-width:0;margin:0}
+.wl-dialog .wl-source-title .wl-link {flex:none;min-height:23px}
+.wl-dialog .wl-source-title b {font-weight:600;color:var(--green)}
+.wl-dialog .wl-source-settings {padding:0 0 12px 23px}
+.wl-dialog .wl-source-settings pre {max-height:130px;margin:0 0 8px;border-radius:8px}
+.wl-dialog .wl-source-settings label {display:flex;gap:8px;align-items:center;margin:6px 0;font-size:13px}
+.wl-dialog .wl-source-settings :is(input[type=text],select) {font-size:13px;padding:6px 8px}
+.wl-dialog .wl-sources .wl-source-settings input[type=text] {margin-top:0;width:auto;min-width:0}
+.wl-dialog .wl-source-settings .wl-delete {margin-top:4px}

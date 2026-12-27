@@ -1,0 +1,23 @@
+.wl-dialog .wl-version-note .wl-row{margin:0}
+.wl-dialog .wl-version-note strong,.wl-dialog .wl-version-head strong{color:var(--green);overflow-wrap:anywhere}
+.wl-dialog .wl-version-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
+.wl-dialog .wl-version-grid>div{padding:10px 13px;border-radius:9px;background:#f1f0eb;white-space:pre-wrap}
+.wl-dialog .wl-version-grid>div+div{background:var(--muted)}
+.wl-dialog .wl-version-head strong{font-size:16px}
+.wl-dialog .wl-version-counts{gap:5px 20px;color:var(--green);font-size:13px;font-weight:600}
+.wl-dialog .wl-version-list{margin:10px 0 12px;padding:0 15px;border:1px solid var(--line);border-radius:12px;background:white;max-height:min(330px,38dvh);overflow:auto;overscroll-behavior:contain}
+.wl-dialog .wl-version-change{margin:0;padding:12px 0}
+.wl-dialog .wl-version-change:first-child{border-top:0}
+.wl-dialog .wl-version-change p{margin:5px 0 0;white-space:pre-wrap}
+.wl-dialog .wl-version-single{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 16px}
+.wl-dialog .wl-version-single>p{margin:0;flex:1;min-width:min(172px,100%)}
+.wl-dialog .wl-version-single summary{margin:0;font-size:13px}
+.wl-dialog .wl-version-single details[open]{width:100%}
+.wl-dialog .wl-version-change strong{padding:1px 8px;background:var(--muted);color:var(--green);border-radius:5px;font-size:13px}
+.wl-dialog .wl-version-change strong:is([data-change="删除"],[data-change="停用"]){background:#faf0e8;color:#904025}
+.wl-dialog .wl-version-footer small{flex:1;min-width:min(100%,220px)}
+@media(max-width:600px){
+  .wl-dialog .wl-version-grid{grid-template-columns:minmax(0,1fr);gap:5px}
+  .wl-dialog .wl-version-list{max-height:none}
+  .wl-dialog .wl-version-footer .wl-primary{width:100%}
+}

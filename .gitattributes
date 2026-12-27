@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Preserve the exact bytes shipped in the 0.4.2 plugin archive.
+/cordis.patch.yml -text
+/locale/en.json -text
+/locale/zh.json -text
+/profile.js -text

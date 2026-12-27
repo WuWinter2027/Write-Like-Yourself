@@ -1,0 +1,39 @@
+.wl-dialog .wl-file-totals {
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 14px;
+  padding:10px 14px;margin-bottom:10px;border-radius:10px;background:var(--muted);
+  color:var(--green);font-size:13px;font-variant-numeric:tabular-nums
+}
+.wl-dialog .wl-file-view {
+  --preview-height:clamp(176px,28vh,252px);
+  display:grid;grid-template-columns:minmax(182px,24%) minmax(0,1fr);
+  align-items:start;gap:18px;margin:10px 0
+}
+.wl-dialog .wl-file-list {
+  display:grid;grid-template-columns:minmax(0,1fr);gap:2px;
+  max-height:max(318px,calc(var(--preview-height) + 54px));overflow:auto;overscroll-behavior:contain;
+  border:1px solid var(--line);border-radius:10px;padding:5px;background:#fff
+}
+.wl-dialog .wl-file-list button {
+  white-space:normal;justify-content:space-between;text-align:left;line-height:1.45;
+  padding:4px 9px;min-height:30px;border-radius:7px;font-size:13px
+}
+.wl-dialog .wl-file-list button small {flex:none;font-variant-numeric:tabular-nums}
+.wl-dialog .wl-file-list button[aria-pressed=true] {background:var(--green);color:#fff;font-weight:600}
+.wl-dialog .wl-file-list button[aria-pressed=true] small {color:inherit}
+.wl-dialog .wl-file-list button[aria-pressed=false]:hover {background:var(--muted);text-decoration:none}
+.wl-dialog .wl-file-view .wl-row {margin:0 0 2px;gap:2px 10px}
+.wl-dialog .wl-file-info {margin-bottom:8px}
+.wl-dialog .wl-deliver-options{display:flex;gap:4px 16px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.wl-dialog .wl-deliver-options summary{margin:0;font-size:13px}
+.wl-dialog .wl-delivery>.wl-row:last-child{margin:8px 0 0}
+.wl-dialog .wl-delivery .wl-preview {
+  height:var(--preview-height);margin:0;white-space:pre-wrap;font-size:14px;line-height:1.8;
+  overscroll-behavior:contain
+}
+@media(max-width:680px){
+  .wl-dialog .wl-file-view {grid-template-columns:minmax(0,1fr);gap:10px}
+  .wl-dialog .wl-file-list {grid-template-columns:repeat(2,minmax(0,1fr));max-height:204px}
+  .wl-dialog .wl-file-list button {padding:6px;min-height:36px;gap:3px;flex-wrap:wrap}
+  .wl-dialog .wl-file-list button small {font-size:11px}
+  .wl-dialog .wl-delivery>.wl-row:last-child {gap:10px}
+}

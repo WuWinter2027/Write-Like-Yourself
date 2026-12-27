@@ -1,0 +1,16 @@
+/client.js
+/node_modules/
+/dist/
+/coverage/
+/release/
+/samples/
+/profiles/
+*.tgz
+*.zip
+*.doc
+*.docx
+*.pdf
+*.txt
+*.log
+wly-profile-*.json
+.env*

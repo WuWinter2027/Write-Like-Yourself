@@ -1,0 +1,138 @@
+.wl-dialog .wl-kit input[type=text]{width:100%;margin-top:5px;min-width:0}
+.wl-dialog .wl-kit input[type=number]{background:#fff;border:1px solid #ccd6cf;border-radius:8px;margin:5px 5px 0;padding:5px 7px;width:86px}
+.wl-dialog .wl-command{position:relative}
+.wl-dialog .wl-command>small,.wl-dialog .wl-command>button{position:absolute;right:0;top:0;margin:0;min-height:0;line-height:23px}
+.wl-dialog .wl-command input{font-family:Consolas,monospace}
+.wl-dialog .wl-kit .wl-path{margin-bottom:18px;padding-bottom:11px;border-bottom:1px solid var(--line)}
+.wl-dialog .wl-kit .wl-path small{font-size:13px}
+.wl-dialog .wl-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0}
+.wl-dialog button.wl-choice{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;
+  padding:23px 19px;min-height:117px;border:1px solid var(--line);background:white;
+  border-radius:13px;color:var(--green);white-space:normal;text-align:left
+}
+.wl-dialog .wl-choice strong{font-size:16px}
+.wl-dialog .wl-choice small{margin-top:6px;font-size:13px}
+.wl-dialog .wl-choice span:last-child{font-size:18px}
+.wl-dialog button.wl-choice:hover:not(:disabled){border-color:#759687;background:var(--muted);text-decoration:none}
+.wl-dialog .wl-summary,.wl-dialog .wl-preset,.wl-dialog .wl-rule-edit{
+  background:var(--muted);padding:17px 19px;border-radius:13px;min-width:0
+}
+.wl-dialog .wl-summary>small,.wl-dialog .wl-preset>small{margin-top:4px}
+.wl-dialog .wl-summary>small,.wl-dialog .wl-inbox small,.wl-dialog .wl-kit .wl-footnote small{font-size:13px}
+.wl-dialog .wl-footnote{border-left:3px solid #b28b42}
+.wl-dialog .wl-preset,.wl-dialog .wl-rule-edit{border:1px solid var(--line);background:#fff}
+.wl-dialog .wl-preset .wl-primary{width:100%;margin-top:10px}
+.wl-dialog .wl-preset>p{min-height:123px;padding-left:14px;border-left:2px solid #c6ad78}
+.wl-dialog .wl-kit .wl-range{padding:10px 16px}
+.wl-dialog .wl-kit .wl-single{margin-top:12px;padding:12px 16px;border-left:3px solid var(--green)}
+.wl-dialog .wl-single .wl-row,.wl-dialog .wl-single p{margin:0;gap:6px}
+.wl-dialog .wl-single .wl-primary,.wl-dialog .wl-single p{margin-top:8px}
+.wl-dialog .wl-single small{font-size:13px}
+.wl-dialog .wl-auto{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.wl-dialog .wl-auto .wl-row{margin:0}
+.wl-dialog .wl-auto .wl-row small{flex:1;min-width:170px}
+.wl-dialog .wl-auto .wl-row span{min-width:0;flex:1}
+.wl-dialog .wl-auto .wl-row div{min-width:0;flex:1 1 240px}
+.wl-dialog .wl-auto .wl-summary>.wl-row:last-child{margin-top:12px}
+.wl-dialog .wl-auto-drop{padding:24px 18px;text-align:center;border:1px dashed #83a995;border-radius:14px;background:#fff;color:var(--faint)}
+.wl-dialog .wl-auto-drop small,.wl-dialog .wl-auto .wl-actions{margin-top:10px}
+.wl-dialog .wl-auto-drop textarea{margin:10px auto}
+.wl-dialog .wl-auto-list{max-height:188px;overflow:auto}
+.wl-dialog .wl-auto-list:empty{display:none}
+.wl-dialog .wl-auto-list .wl-row{border-bottom:1px solid var(--line);padding:7px 1px}
+.wl-dialog .wl-auto .wl-primary{min-width:132px;white-space:normal}
+.wl-dialog .wl-auto-result,.wl-dialog .wl-auto-progress{border-left:3px solid var(--green)}
+@media(min-width:721px){
+  .wl-dialog .wl-auto{gap:9px}
+  .wl-dialog .wl-auto .wl-auto-filled{padding:7px 12px}
+  .wl-dialog .wl-auto-filled small,.wl-dialog .wl-auto-list .wl-row small{display:inline;margin:0 0 0 12px}
+  .wl-dialog .wl-auto-list{max-height:116px}
+  .wl-dialog .wl-auto-list .wl-row{padding:2px 1px}
+  .wl-dialog .wl-auto .wl-summary{padding:10px 16px}
+  .wl-dialog .wl-auto .wl-summary>p{margin:3px 0}
+  .wl-dialog .wl-auto .wl-summary>small{margin-top:2px;line-height:1.46}
+  .wl-dialog .wl-auto .wl-summary>.wl-row:last-child{margin-top:6px}
+}
+@media(max-width:460px){
+  .wl-dialog header .wl-close{order:-1}
+  .wl-dialog .wl-auto .wl-primary{width:100%}
+}
+.wl-dialog .wl-range summary{margin-bottom:0}
+.wl-dialog .wl-bounded{max-height:154px;overflow:auto;margin:8px 0}
+.wl-dialog .wl-bounded>div{padding:5px 0;border-bottom:1px solid var(--line)}
+.wl-dialog .wl-kit .wl-preview[aria-label="分析任务预览"],.wl-dialog .wl-passages{height:clamp(138px,20vh,196px);margin:0 0 4px;font-size:13px}
+.wl-dialog .wl-passages{overflow:auto;border-radius:10px;background:#fff;border:1px solid var(--line);padding:12px 16px}
+.wl-dialog .wl-passages>div>div{font-size:15px;white-space:pre-wrap;line-height:1.8}
+.wl-dialog .wl-passages>div+div{margin-top:10px}
+.wl-dialog .wl-passages small{color:var(--green);font-weight:600}
+.wl-dialog .wl-kit .wl-continue{margin-top:0}
+.wl-dialog .wl-kit .wl-rules{grid-template-columns:minmax(0,1fr) minmax(290px,36%)}
+.wl-dialog .wl-rules>section>.wl-summary{margin-bottom:10px;padding:10px 13px}
+.wl-dialog .wl-setup{position:sticky;top:14px;max-height:min(715px,84dvh);overflow:auto;scroll-padding-block:10px}
+.wl-dialog .wl-setup>.wl-primary{width:100%;margin-top:12px}
+.wl-dialog .wl-setup>.wl-rule{margin:12px 0}
+.wl-dialog .wl-setup .wl-row{gap:6px}
+.wl-dialog .wl-setup>label,.wl-dialog .wl-setup .wl-command label{margin:7px 0}
+.wl-dialog .wl-setup>small{margin-top:2px;font-size:12px}
+.wl-dialog .wl-setup b{overflow-wrap:anywhere}
+.wl-dialog .wl-setup .wl-command+small{font-size:12px}
+.wl-dialog .wl-inbox{margin:12px 0;border:1px dashed #9bb4a9;padding:9px 13px;border-radius:12px}
+.wl-dialog .wl-inbox .wl-row{margin:0;gap:4px}
+.wl-dialog .wl-inbox .wl-outline,.wl-dialog .wl-keep .wl-outline,.wl-dialog .wl-trait .wl-outline{font-size:13px;padding:4px 12px}
+.wl-dialog .wl-inbox textarea{margin:7px 0;padding:7px 10px;font-size:13px}
+.wl-dialog .wl-trait p{margin:6px 0}
+.wl-dialog .wl-trait-tools,.wl-dialog .wl-trait-meta{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap}
+.wl-dialog .wl-trait-meta b{font-size:12px;background:var(--muted);border-radius:5px;padding:2px 7px;color:var(--green)}
+.wl-dialog .wl-trait-meta small:last-child,.wl-dialog .wl-trait-tools>.wl-actions{margin-left:auto}
+.wl-dialog .wl-trait-meta .wl-enabled{color:var(--green);font-weight:600}
+.wl-dialog .wl-trait-tools details[open]{width:100%}
+.wl-dialog .wl-rule-edit{padding:14px}
+.wl-dialog .wl-rule-edit .wl-row:last-child{margin-bottom:0}
+.wl-dialog .wl-evidence{font-size:13px}
+.wl-dialog .wl-evidence summary{margin:4px 0}
+.wl-dialog .wl-evidence[open]{border-left:2px solid #9bb4a9;padding-left:12px}
+.wl-dialog .wl-evidence[open] p{font-size:13px}
+.wl-dialog .wl-trait .wl-evidence[open] pre,.wl-dialog .wl-keep pre{border-radius:7px}
+.wl-dialog .wl-keep{margin:8px 0 0}
+.wl-dialog .wl-keep .wl-actions{margin:9px 0;gap:6px}
+.wl-dialog .wl-keep .wl-actions select{font-size:13px}
+.wl-dialog .wl-keep .wl-row{border-top:1px solid #cddbd4}
+.wl-dialog .wl-kit .wl-recap .wl-warn{color:#9f4228}
+.wl-dialog .wl-kit .wl-analysis{grid-template-columns:minmax(0,1.37fr) minmax(0,1fr);gap:18px;margin-top:14px}
+.wl-dialog .wl-kit .wl-analysis-id{color:var(--green);font-weight:600;font-size:13px;font-variant-numeric:tabular-nums}
+.wl-dialog .wl-range .wl-row,.wl-dialog .wl-receive .wl-row{margin:2px 0;gap:6px}
+.wl-dialog .wl-analysis section>.wl-row:first-child{margin-top:0}
+.wl-dialog .wl-analysis select,.wl-dialog .wl-inbox select{font-size:13px;max-width:100%;min-width:0}
+.wl-dialog .wl-analysis .wl-actions{gap:7px}
+.wl-dialog .wl-analysis section>.wl-actions{margin-top:9px}
+.wl-dialog .wl-analysis .wl-row.wl-compact{margin:0 0 3px}
+.wl-dialog .wl-receive{padding:14px 16px;align-self:start}
+.wl-dialog .wl-receive .wl-check{font-size:13px;margin:5px 0}
+.wl-dialog .wl-receive .wl-short{margin:8px 0 3px;height:76px;padding:8px 10px;font-size:13px}
+.wl-dialog .wl-receive .wl-rule{margin:9px 0}
+.wl-dialog .wl-receive .wl-link{margin:3px 12px 0 0}
+.wl-dialog .wl-done{font-weight:600;color:var(--green)}
+.wl-dialog .wl-inbox .wl-done{margin-top:5px}
+.wl-dialog .wl-kit .wl-inbox>.wl-row{gap:8px;margin-bottom:3px}
+.wl-dialog .wl-inbox .wl-warn,.wl-dialog .wl-receive .wl-warn{font-size:13px;margin:3px 0;line-height:1.5}
+@media(max-width:720px){
+  .wl-dialog .wl-kit .wl-rules,.wl-dialog .wl-choices,.wl-dialog .wl-kit .wl-analysis{grid-template-columns:minmax(0,1fr)}
+  .wl-dialog .wl-choices{margin:12px 0;gap:10px}
+  .wl-dialog button.wl-choice{min-height:88px;padding:15px 13px;gap:11px}
+  .wl-dialog .wl-choice small{margin-top:3px}
+  .wl-dialog .wl-preset>p{min-height:0}
+  .wl-dialog .wl-setup{position:static;max-height:none}
+  .wl-dialog .wl-summary{padding:13px}
+  .wl-dialog .wl-kit .wl-path{margin-bottom:10px;padding-bottom:6px}
+}
+@media(max-width:540px){
+  .wl-dialog nav{gap:12px;padding:0 14px}
+  .wl-dialog nav button{font-size:12px}
+  .wl-dialog .wl-kit .wl-path small{font-size:12px}
+}
+@media(max-width:370px){
+  .wl-dialog nav{padding:0 6px;gap:5px;justify-content:space-between;flex-wrap:wrap}
+  .wl-dialog .wl-trait-tools>.wl-actions{gap:6px}
+  .wl-dialog .wl-analysis .wl-primary,.wl-dialog .wl-analysis .wl-outline{font-size:13px;padding:7px 10px}
+}

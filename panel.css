@@ -1,0 +1,109 @@
+dialog.wl-dialog{
+  --ink:#203a35;--green:#155c4b;--faint:#60746e;--line:#d9e0d9;--bg:#fafaf6;--muted:#edf2ed;
+  width:min(930px,95vw);height: min(748px,91dvh);max-width:96vw;max-height:94dvh;
+  margin:auto;padding:0;position:fixed;inset:0;overflow:auto;overscroll-behavior:contain;
+  color:var(--ink);background:var(--bg);border:1px solid #ffffff70;border-radius:19px;
+  box-shadow:0 30px 88px #102b2847;line-height:1.65;font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;
+  text-align:left;word-break:normal;overflow-wrap:anywhere;color-scheme:light;letter-spacing:normal;
+  -webkit-app-region:no-drag;user-select:text;
+}
+.wl-dialog::backdrop{background:#102b2954;backdrop-filter:blur(3px)}
+.wl-dialog *{box-sizing:border-box}
+.wl-dialog [hidden]{display:none!important}
+.wl-dialog header,.wl-dialog nav,.wl-dialog .wl-row,.wl-dialog .wl-brand{display:flex;align-items:center;gap:12px}
+.wl-dialog header{margin:0;padding:20px 26px 14px;position:static;background:none}
+.wl-dialog .wl-brand{font:600 23px/1.2 Georgia,serif;letter-spacing:-.65px;margin-right:auto}
+.wl-dialog .wl-brand small{margin:4px 0 0;letter-spacing:1px;font:12px/1.4 "Microsoft YaHei",sans-serif}
+.wl-dialog .wl-brand img{display:block;flex-shrink:0}
+.wl-dialog button,.wl-dialog input,.wl-dialog select,.wl-dialog textarea{font:inherit;color:inherit;margin:0;box-shadow:none;letter-spacing:normal}
+.wl-dialog button{display:inline-flex;gap:6px;justify-content:center;align-items:center;cursor:pointer;white-space:nowrap;font-weight:500;line-height:1.5;background:transparent;min-height:28px;padding:0;border:none;transition:background .15s,color .15s}
+.wl-dialog button:disabled{opacity:.48;cursor:default}
+.wl-dialog button:hover:not(:disabled){text-decoration:underline;text-underline-offset:4px}
+.wl-dialog .wl-close{font-size:25px;line-height:1;width:34px;height:34px;color:var(--faint);border-radius:50%}
+.wl-dialog .wl-close:hover{background:#e6ebe6;text-decoration:none!important}
+.wl-dialog nav{margin:0;padding:0 28px;gap:30px;border-bottom:1px solid var(--line);overflow:auto}
+.wl-dialog nav button{padding:9px 0 12px;color:var(--faint);border-bottom:3px solid transparent;border-radius:0}
+.wl-dialog nav button[aria-pressed=true]{color:var(--green);font-weight:650;border-color:var(--green)}
+.wl-dialog main{display:block;padding:23px 28px;min-height:0;overflow:visible;background:transparent}
+.wl-dialog .wl-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,31%);align-items:start;gap:24px}
+.wl-dialog .wl-half{grid-template-columns:repeat(2,minmax(0,1fr))}
+.wl-dialog .wl-row{margin:12px 0;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wl-dialog .wl-top{margin-top:0}
+.wl-dialog .wl-side{background:var(--muted);padding:20px;border-radius:14px;max-height:525px;overflow:auto}
+.wl-dialog .wl-side>.wl-row:first-child{margin-top:0}
+.wl-dialog .wl-rule{margin:18px 0;background:#cfdad2;height:1px}
+.wl-dialog .wl-stats,.wl-dialog article{margin:15px 0 0;border-top:1px solid var(--line);padding:12px 0 0}
+.wl-dialog .wl-results{margin-top:24px}
+.wl-dialog .wl-results p{background:#f0efe8;color:#5d5144;padding:11px;border-radius:9px}
+.wl-dialog .wl-results p+p{background:#e8f1e8;color:var(--ink)}
+.wl-dialog h3,.wl-dialog p,.wl-dialog ul,.wl-dialog pre{display:block;margin:0;padding:0;line-height:1.7}
+.wl-dialog h3{font-weight:650;font-size:17px}
+.wl-dialog p,.wl-dialog pre,.wl-dialog ul{margin:9px 0 14px;color:#455952;font-size:14px}
+.wl-dialog ul{padding-left:17px;list-style:disc}
+.wl-dialog pre{white-space:pre-wrap;max-height:180px;overflow:auto;font:inherit;background:#fff;padding:10px}
+.wl-dialog label{display:block;font-size:14px;font-weight:600;margin:10px 0}
+.wl-dialog label>span:not(:only-child){font-weight:400}
+.wl-dialog label.wl-check{display:flex;cursor:pointer;align-items:flex-start;font-weight:400;gap:9px}
+.wl-dialog input[type=checkbox]{appearance:auto;flex:none;width:15px;height:15px;margin-top:4px;accent-color:var(--green);cursor:pointer}
+.wl-dialog input[type=text],.wl-dialog select,.wl-dialog textarea{
+  display:block;background:#fff;color:var(--ink);border:1px solid #ccd6cf;border-radius:9px;padding:8px 12px;font-size:14px;font-weight:400;
+}
+.wl-dialog input[type=text]{flex:1;min-width:120px}
+.wl-dialog select{appearance:auto;cursor:pointer;width:auto;max-width:100%;padding:7px 10px}
+.wl-dialog textarea{resize:vertical;width:100%;height:135px;min-height:74px;line-height:1.9;padding:12px 14px}
+.wl-dialog label textarea{margin-top:7px}
+.wl-dialog .wl-long{height:clamp(145px,25vh,236px);font-size:15px}
+.wl-dialog .wl-short{height:78px}
+.wl-dialog .wl-preview{height:clamp(180px,42vh,410px);margin-bottom:12px}
+.wl-dialog :is(textarea,input)::placeholder{color:#798781}
+.wl-dialog :is(textarea,input,select,button):focus-visible{outline:2px solid #458174;outline-offset:2px}
+.wl-dialog small{display:block;color:var(--faint);font:12px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+.wl-dialog summary{cursor:pointer;margin:7px 0;color:var(--green)}
+.wl-dialog .wl-primary,.wl-dialog .wl-outline{border-radius:9px;padding:9px 15px;background:var(--green);color:white;font-weight:600}
+.wl-dialog .wl-outline{background:transparent;color:var(--green);border:1px solid #a3bcb1}
+.wl-dialog .wl-primary:hover:not(:disabled){background:#0f4c3e;text-decoration:none}
+.wl-dialog .wl-link,.wl-dialog .wl-delete{color:var(--green);font-size:13px}
+.wl-dialog .wl-warn,.wl-dialog .wl-delete{color:#9f4228}
+.wl-dialog .wl-data,.wl-dialog .wl-ask{max-width:640px;margin:14px auto}
+.wl-dialog .wl-msg{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;bottom:14px;margin:0 auto;background:#1b4037;color:#fff;width:fit-content;max-width:90%;padding:9px 17px;border-radius:11px;box-shadow:0 4px 24px #102b291c}
+.wl-dialog .wl-msg button{font-size:19px}
+@media(max-width:720px){
+  .wl-dialog .wl-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .wl-dialog .wl-side{max-height:none;padding:16px}
+  .wl-dialog .wl-brand{font-size:18px;gap:8px}
+  .wl-dialog header,.wl-dialog main{padding:16px}
+  .wl-dialog header{flex-wrap:wrap;gap:6px}
+  .wl-dialog nav{gap:18px;padding:0 16px}
+  .wl-dialog .wl-row{gap:6px}
+}
+@media(max-width:460px){
+  .wl-dialog .wl-brand img{height:32px;width:32px}
+  .wl-dialog .wl-brand{font-size:16px}
+  .wl-dialog header select{padding:6px;min-width:0;font-size:13px}
+  .wl-dialog nav{gap:14px}
+  .wl-dialog nav button{font-size:13px}
+}
+.wl-dialog .wl-drop,.wl-dialog .wl-local,.wl-dialog .wl-meter{
+  padding:12px 15px;margin:12px 0;background:#edf3ee;color:#25584b;border-radius:10px
+}
+.wl-dialog .wl-drop{border:1px dashed #91ad9c;text-align:center;padding:18px 10px}
+.wl-dialog .wl-local .wl-row{margin:2px 0 8px}
+.wl-dialog .wl-local span{flex:1;min-width:120px}
+.wl-dialog label.wl-limit{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:13px}
+.wl-dialog .wl-limit select{font-size:13px;padding:6px}
+.wl-dialog .wl-preview{height:clamp(150px,35vh,340px);white-space:pre-wrap}
+.wl-dialog .wl-msg{position:sticky;z-index:5}
+.wl-dialog .wl-quick-intro,.wl-dialog .wl-quick-actions,.wl-dialog .wl-actions {
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap
+}
+.wl-dialog .wl-quick-intro{justify-content:space-between;margin:0 0 15px}
+.wl-dialog .wl-quick-intro>div{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 14px}
+.wl-dialog .wl-quick-intro+.wl-grid .wl-long{height:clamp(115px,calc(91dvh - 555px),173px)}
+.wl-dialog .wl-quick-intro+.wl-grid>section>.wl-row{margin:9px 0}
+.wl-dialog .wl-quick-intro+.wl-grid>section>.wl-top{margin-top:0}
+.wl-dialog summary:focus-visible{outline:2px solid #458174;outline-offset:2px}
+@media(max-width:540px){
+  .wl-dialog .wl-quick-intro{gap:2px;margin-bottom:8px}
+  .wl-dialog .wl-quick-intro+.wl-grid .wl-long{height:154px}
+  .wl-dialog .wl-quick-actions{margin-left:auto}
+}

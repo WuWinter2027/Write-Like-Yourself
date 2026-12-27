@@ -1,0 +1,35 @@
+{
+  "name": "dsh-write-like-yourself",
+  "version": "0.4.2",
+  "icon": "./icon.png",
+  "description": "Write Like Yourself · 法学生的个人文风写作台",
+  "type": "module",
+  "keywords": ["dsh-plugin", "deepseek-harness", "writing", "law"],
+  "exports": {
+    ".": "./index.js",
+    "./client": { "default": "./client.js" },
+    "./package.json": "./package.json",
+    "./locale/*": "./locale/*",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "icon.png", "locale/en.json", "locale/zh.json", "cordis.patch.yml",
+    "index.js", "client.js", "skill-store.js", "skill-kit.js",
+    "analysis-service.js", "analysis-protocol.js", "skill-analysis.js", "analysis-inbox.js", "profile.js",
+    "auto-service.js", "auto-analysis.js",
+    "skill-model.js", "skill-workflows.js", "skills/wly/SKILL.md", "README.md",
+    "vendor/pinyin/LICENSE", "vendor/pinyin/NOTICE.md",
+    "vendor/pdfjs/LICENSE", "vendor/pdfjs/CMAPS-LICENSE", "vendor/pdfjs/NOTICE.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "inject": ["@deepseek-ai/dsh-client-ui-session","@deepseek-ai/dsh-client-ui-conversation"] }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "prepack": "node build.mjs",
+    "verify:pack": "node tests/verify-package.mjs"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
